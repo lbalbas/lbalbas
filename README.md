@@ -27,7 +27,7 @@ I'm a **Fullstack Developer** and **Computer Engineer** based in Venezuela. I'm 
 ### ✨ Highlighted Projects
 
 - **[Kaku Blogs](https://github.com/lbalbas/kaku-blogs)**: A premium, Medium-inspired platform with rich text editing, background autosave, and a focus on sleek UI/UX.
-- **[YelpCamp](https://github.com/lbalbas/t3-yelp-camp)**: A fullstack campground discovery platform with interactive mapping, secure authentication, and community reviews.
+- **[Web-Ludo](https://github.com/lbalbas/web-ludo)**: A fullstack, real-time multiplayer Ludo board game featuring online lobbies and local hot-seat play.
 
 ### 📫 Connect with me
 - 🌐 [lbalbas.com](https://lbalbas.com)
