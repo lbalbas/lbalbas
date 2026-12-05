@@ -26,7 +26,7 @@ I'm a **Fullstack Developer** and **Computer Engineer** based in Venezuela. I'm 
 
 ### ✨ Highlighted Projects
 
-- **[Kaku Blogs](https://github.com/lbalbas/kaku-blogs)**: A premium, Medium-inspired platform with rich text editing, background autosave, and a focus on sleek UI/UX.
+- **[SetPlay](https://github.com/lbalbas/setplay)**: An edge-first Fighting Game Community (FGC) tournament stream hub built with TanStack Start and Cloudflare Workers (D1 & KV), featuring multi-layer Twitch/start.gg stream matching and Web Push alerts.
 - **[Web-Ludo](https://github.com/lbalbas/web-ludo)**: A fullstack, real-time multiplayer Ludo board game featuring online lobbies and local hot-seat play.
 
 ### 📫 Connect with me
